@@ -1,1 +1,1 @@
-Welcome to the pensive wiki!
+- [FAQ](FAQ)
