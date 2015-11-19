@@ -1,1 +1,1 @@
-- [FAQ](FAQ)
+- [FAQ](FAQ) -- Answers to frequently asked questions.
