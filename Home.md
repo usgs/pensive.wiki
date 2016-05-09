@@ -1,2 +1,2 @@
 - [FAQ](FAQ) -- Answers to frequently asked questions.
-- [tips](Tips) -- Configuration tips.
+- [Tips](tips) -- Configuration tips.
